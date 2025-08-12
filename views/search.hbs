@@ -1,0 +1,14 @@
+<h2>Search Movies by Title</h2>
+<form method="get" action="/data/search/title">
+  <input type="text" name="movie_title" value="{{query}}">
+  <button type="submit">Search</button>
+</form>
+
+{{#if movies}}
+  <h3>Results:</h3>
+  <ul>
+    {{#each movies}}
+      <li>{{this.Title}} (Metascore: {{this.Metascore}})</li>
+    {{/each}}
+  </ul>
+{{/if}}

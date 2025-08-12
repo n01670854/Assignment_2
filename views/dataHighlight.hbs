@@ -1,0 +1,15 @@
+<h2>All Movies (Highlight Blank Metascore)</h2>
+<table border="1" cellpadding="5">
+  <tr>
+    <th>ID</th>
+    <th>Title</th>
+    <th>Metascore</th>
+  </tr>
+  {{#each movies}}
+    {{#highlightIfBlank this.Metascore}}
+      <td>{{this.Movie_ID}}</td>
+      <td>{{this.Title}}</td>
+      <td>{{this.Metascore}}</td>
+    {{/highlightIfBlank}}
+  {{/each}}
+</table>
